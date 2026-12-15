@@ -19,4 +19,4 @@
 
 - 使用 Markdown 编写，内容与样式分离；
 - 使用 Material 主题，支持搜索、代码高亮和明暗主题切换；
-- 推送 main 分支后由 GitHub Actions 自动构建并部署。
+- 推送 main 分支后由 GitHub Actions 自动构建并部署。本页面用于验证GitHub Actions自动部署。
